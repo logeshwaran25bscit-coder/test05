@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [dedb428] - 2026-12-31 11:15:36 IST
+
+- **Progression**: `725e07e` --> `14f78d2` --> `dedb428`
+- **Old Commit Hash**: `725e07e`
+- **New Commit Hash**: `dedb428`
+- **Timestamp (IST)**: `2026-12-31 11:15:36 IST`
+- **Commit Message**: `[6/40] docs: describe ancient painting techniques`
+
+### Progression Summary
+Created `docs/06-ancient-painting-techniques.md` describing seven historical painting methods.
+Covers prehistoric cave painting, Egyptian gum tempera, buon/secco fresco, encaustic hot wax, egg tempera, East Asian ink/mineral wash, and Greek vase slip painting.
+This is commit `[6/40]` in the numbered pre-app progression series following `725e07e` and changelog `14f78d2`.
+
+### Keylogger Report
+`setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` is the newest log and records VS Code activity in `greatest`.
+It captures the user typing `prompt6: describe ancient painting techniques.commit it` (with backspaces).
+This directly corresponds to creating and committing `docs/06-ancient-painting-techniques.md` with prefix `[6/40]`.
+The log file itself remains untracked in `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [725e07e] - 2026-12-31 11:14:27 IST
 
 - **Progression**: `a5f6e6b` --> `814947d` --> `725e07e`
