@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b67e4c5] - 2026-12-31 11:33:14 IST
+
+- **Progression**: `ae2f945` --> `c975270` --> `b67e4c5`
+- **Old Commit Hash**: `ae2f945`
+- **New Commit Hash**: `b67e4c5`
+- **Timestamp (IST)**: `2026-12-31 11:33:14 IST`
+- **Commit Message**: `[14/40] docs: display different types of painting brushes`
+
+### Progression Summary
+Created `docs/14-painting-brushes.md` detailing painting brush shapes, bristle materials, and care tips.
+Covers 10 brush profiles (round, flat, bright, filbert, fan, angular, rigger, mop, wash/hake, comb/rake) and 4 bristle types.
+This is commit `[14/40]` in the numbered pre-app progression series following `ae2f945` and changelog `c975270`.
+
+### Keylogger Report
+`setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` is the newest log and records VS Code activity in `greatest`.
+It captures the user typing `prompt 14:display different types of painting brushes.commit it`.
+This directly corresponds to creating and committing `docs/14-painting-brushes.md` with prefix `[14/40]`.
+The log file itself remains untracked in `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [ae2f945] - 2026-12-31 11:31:09 IST
 
 - **Progression**: `7ae9f7e` --> `f3a6ba5` --> `ae2f945`
