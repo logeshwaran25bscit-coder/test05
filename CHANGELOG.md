@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [ad5b833] - 2026-12-31 12:46:18 IST
+
+- **Progression**: `964a3b4` --> `030004c` --> `ad5b833`
+- **Old Commit Hash**: `964a3b4`
+- **New Commit Hash**: `ad5b833`
+- **Timestamp (IST)**: `2026-12-31 12:46:18 IST`
+- **Commit Message**: `[38/40] docs: document Colora app and user flow`
+
+### Progression Summary
+Replaced the generic README with project documentation for Colora and App ID `247`.
+Added the target end users, current and planned features, technical flows, technology, setup instructions, and limitations.
+Clarified that documented color features and the login/register UI are not connected to working services yet.
+
+### Keylogger Report
+The newest available log, `setup/keylogger/Windows/logs/2026-12-31__12-01-09.log`, contains no prompt 38 entry.
+It therefore does not independently confirm this change; the README reflects the user's prompt in this session.
+The captured entries in that log cover earlier color encyclopedia and palette requests.
+
+---
+
 ## [964a3b4] - 2026-12-31 12:43:20 IST
 
 - **Progression**: `365540c` --> `802b678` --> `964a3b4`
