@@ -102,8 +102,12 @@ class _RegisterScreenState extends State<RegisterScreen> {
                         border: OutlineInputBorder(),
                       ),
                       validator: (value) {
-                        if (value == null || value.isEmpty) return 'Enter a password';
-                        if (value.length < 8) return 'Use at least 8 characters';
+                        if (value == null || value.isEmpty) {
+                          return 'Enter a password';
+                        }
+                        if (value.length < 8) {
+                          return 'Use at least 8 characters';
+                        }
                         return null;
                       },
                     ),
@@ -119,8 +123,12 @@ class _RegisterScreenState extends State<RegisterScreen> {
                         border: OutlineInputBorder(),
                       ),
                       validator: (value) {
-                        if (value == null || value.isEmpty) return 'Confirm your password';
-                        if (value != _passwordController.text) return 'Passwords do not match';
+                        if (value == null || value.isEmpty) {
+                          return 'Confirm your password';
+                        }
+                        if (value != _passwordController.text) {
+                          return 'Passwords do not match';
+                        }
                         return null;
                       },
                       onFieldSubmitted: (_) => _submit(),

@@ -1,5 +1,5 @@
-name: rainwater_calculator
-description: "Colora: explore and create with color."
+name: colora
+description: "Colora: explore color history, art, and creative palettes."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -28,10 +28,16 @@ environment:
 # the latest version available on pub.dev. To see which dependencies have newer
 # versions available, run `flutter pub outdated`.
 dependencies:
+  camera: ^0.12.2
   flutter:
     sdk: flutter
+  flutter_markdown_plus: ^2.0.2
+  flutter_tts: ^4.2.5
+  image: ^4.15.1
+  image_picker: ^1.2.4
   material_ui: ^1.14.0
   shared_preferences: ^2.5.3
+  speech_to_text: ^7.5.0
 
 dev_dependencies:
   flutter_test:
@@ -64,6 +70,9 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+
+  assets:
+    - assets/learning/
 
   # To add assets to your application, add an assets section, like this:
   # assets:

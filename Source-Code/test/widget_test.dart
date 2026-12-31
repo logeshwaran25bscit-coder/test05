@@ -1,43 +1,45 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
-import 'package:rainwater_calculator/app.dart';
+import 'package:colora/app.dart';
+import 'package:colora/services/collection_store.dart';
 
 void main() {
-  testWidgets('App shell renders navigation', (tester) async {
-    await tester.pumpWidget(const RainWaterApp());
-    expect(find.text('Colora'), findsOneWidget);
-    expect(find.text('Calculate'), findsOneWidget);
-    expect(find.text('History'), findsOneWidget);
-    expect(find.text('Guide'), findsOneWidget);
-    expect(find.text('Account'), findsOneWidget);
+  setUp(() {
+    SharedPreferences.setMockInitialValues({});
   });
 
-  testWidgets('Login form validates required credentials', (tester) async {
-    await tester.pumpWidget(const RainWaterApp());
-    await tester.tap(find.text('Account'));
-    await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const Key('account-sign-in')));
-    await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const Key('login-submit')));
+  testWidgets('App opens the color encyclopedia and switches to learning', (
+    tester,
+  ) async {
+    final store = await CollectionStore.create();
+    await tester.pumpWidget(ColoraApp(store: store));
     await tester.pumpAndSettle();
 
-    expect(find.text('Enter your email'), findsOneWidget);
-    expect(find.text('Enter your password'), findsOneWidget);
+    expect(find.text('World Color Encyclopedia'), findsOneWidget);
+    expect(find.text('Ultramarine'), findsOneWidget);
+
+    await tester.tap(find.text('Learn'));
+    await tester.pumpAndSettle();
+    expect(find.text('Learn through art'), findsOneWidget);
+    expect(find.text('Art coloring types'), findsOneWidget);
   });
 
-  testWidgets('Registration form validates required details', (tester) async {
-    await tester.pumpWidget(const RainWaterApp());
-    await tester.tap(find.text('Account'));
-    await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const Key('account-create')));
-    await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const Key('register-submit')));
+  testWidgets('Color detail can save a color to the collection', (
+    tester,
+  ) async {
+    final store = await CollectionStore.create();
+    await tester.pumpWidget(ColoraApp(store: store));
     await tester.pumpAndSettle();
 
-    expect(find.text('Enter your name'), findsOneWidget);
-    expect(find.text('Enter your email'), findsOneWidget);
-    expect(find.text('Enter a password'), findsOneWidget);
-    expect(find.text('Confirm your password'), findsOneWidget);
+    await tester.ensureVisible(find.text('Ultramarine').first);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Ultramarine').first);
+    await tester.pumpAndSettle();
+    await tester.tap(find.byTooltip('Save color'));
+    await tester.pumpAndSettle();
+
+    expect(store.isColorSaved('ultramarine'), isTrue);
+    expect(find.byTooltip('Remove from saved colors'), findsOneWidget);
   });
 }
