@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [3cfafc8] - 2026-12-31 11:40:56 IST
+
+- **Progression**: `9906e07` --> `dc031a3` --> `3cfafc8`
+- **Old Commit Hash**: `9906e07`
+- **New Commit Hash**: `3cfafc8`
+- **Timestamp (IST)**: `2026-12-31 11:40:56 IST`
+- **Commit Message**: `[21/40] docs: explain different coloring methods`
+
+### Progression Summary
+Created `docs/21-different-coloring-methods.md` explaining ten core art coloring methods.
+Covers flat fills, layering/burnishing, wet-on-wet/wet-on-dry washes, glazing, hatching, stippling, dry-brush/scumbling, impasto, resist/masking, and digital blend modes.
+This is commit `[21/40]` in the numbered pre-app progression series following `9906e07` and changelog `dc031a3`.
+
+### Keylogger Report
+`setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` is the newest log and records VS Code activity in `greatest`.
+It captures the user typing `prompt21:explain different coloring methods.commit it` (with backspaces).
+This directly corresponds to creating and committing `docs/21-different-coloring-methods.md` with prefix `[21/40]`.
+The log file itself remains untracked in `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [9906e07] - 2026-12-31 11:40:10 IST
 
 - **Progression**: `19d8aac` --> `e527e44` --> `9906e07`
