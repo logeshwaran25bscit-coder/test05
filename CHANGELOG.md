@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d581c0d] - 2026-12-31 11:11:42 IST
+
+- **Progression**: `b4489e0` --> `45b7900` --> `d581c0d`
+- **Old Commit Hash**: `b4489e0`
+- **New Commit Hash**: `d581c0d`
+- **Timestamp (IST)**: `2026-12-31 11:11:42 IST`
+- **Commit Message**: `[3/40] docs: list different types of art colouring`
+
+### Progression Summary
+Created `docs/03-art-colouring-types.md` listing 35 types of art colouring across 7 categories.
+Categories cover traditional wet media, dry media, ink/markers, printmaking/spray, digital colouring, craft/surface colouring, and stylistic approaches.
+This is commit `[3/40]` in the numbered pre-app progression series following `b4489e0` and changelog `45b7900`.
+
+### Keylogger Report
+`setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` is the newest log and records VS Code activity in `greatest`.
+It captures the user typing `i need 40 commit before creating the app`, `every commit place the number`, and `prompt3:list the different types of art colouring.commit it`.
+This matches the creation and commit of `docs/03-art-colouring-types.md` with the `[3/40]` prefix.
+The log file itself remains untracked in `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [b4489e0] - 2026-12-31 11:08:38 IST
 
 - **Progression**: `a95a8d8` --> `b4489e0`
