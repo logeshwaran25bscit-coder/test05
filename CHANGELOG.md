@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [deb5485] - 2026-12-31 12:14:21 IST
+
+- **Progression**: `0573d73` --> `821de5a` --> `deb5485`
+- **Old Commit Hash**: `0573d73`
+- **New Commit Hash**: `deb5485`
+- **Timestamp (IST)**: `2026-12-31 12:14:21 IST`
+- **Commit Message**: `[29/40] docs: make world color encyclopedia the main feature`
+
+### Progression Summary
+Added documentation making the World Color Encyclopedia the app's central feature.
+Defined the connection from AI color scanner results to matching encyclopedia entries, related shades, explanations, and saved palettes.
+Included confidence, camera accuracy, privacy, cultural-context, and accessibility guidance.
+
+### Keylogger Report
+The newest log records prompt intent to make the encyclopedia the main feature and connect the AI color scanner directly to it.
+The committed document directly describes that integration and the encyclopedia discovery flow.
+The newest log is `setup/keylogger/Windows/logs/2026-12-31__12-01-09.log`.
+
+---
+
 ## [0573d73] - 2026-12-31 12:11:12 IST
 
 - **Progression**: `f7b4545` --> `d41f6da` --> `0573d73`
