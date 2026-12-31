@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [964a3b4] - 2026-12-31 12:43:20 IST
+
+- **Progression**: `365540c` --> `802b678` --> `964a3b4`
+- **Old Commit Hash**: `365540c`
+- **New Commit Hash**: `964a3b4`
+- **Timestamp (IST)**: `2026-12-31 12:43:20 IST`
+- **Commit Message**: `[37/40] feat: add login and registration screens`
+
+### Progression Summary
+Added an Account tab with separate login and registration forms.
+Added required-field, email, password-length, and password-match validation, with navigation between the forms.
+Clearly identified the screens as UI-only; no authentication backend or credential storage was added.
+
+### Keylogger Report
+The newest available log, `setup/keylogger/Windows/logs/2026-12-31__12-01-09.log`, contains no prompt 37 entry.
+It therefore does not independently confirm this change; the UI-only authentication scope reflects the user's instruction in this session.
+The captured entries in that log cover earlier color encyclopedia and palette requests.
+
+---
+
 ## [365540c] - 2026-12-31 12:38:12 IST
 
 - **Progression**: `7917156` --> `bdf5841` --> `365540c`
