@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [ddfe8b9] - 2026-12-31 11:18:28 IST
+
+- **Progression**: `163ce48` --> `d9b82af` --> `ddfe8b9`
+- **Old Commit Hash**: `163ce48`
+- **New Commit Hash**: `ddfe8b9`
+- **Timestamp (IST)**: `2026-12-31 11:18:28 IST`
+- **Commit Message**: `[8/40] docs: list tools used for art coloring`
+
+### Progression Summary
+Created `docs/08-art-coloring-tools.md` cataloging tools used across traditional and digital art coloring.
+Covers brushes and applicators, palettes and mixing tools, dry-media blenders, pens/markers/printmaking tools, surfaces/supports, and digital hardware/software.
+This is commit `[8/40]` in the numbered pre-app progression series following `163ce48` and changelog `d9b82af`.
+
+### Keylogger Report
+`setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` is the newest log and records VS Code activity in `greatest`.
+It captures the user typing `prompt8:list the tools used for art coloring.commit it` (with backspaces).
+This directly corresponds to creating and committing `docs/08-art-coloring-tools.md` with prefix `[8/40]`.
+The log file itself remains untracked in `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [163ce48] - 2026-12-31 11:17:12 IST
 
 - **Progression**: `dedb428` --> `51e1034` --> `163ce48`
