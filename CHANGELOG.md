@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [163ce48] - 2026-12-31 11:17:12 IST
+
+- **Progression**: `dedb428` --> `51e1034` --> `163ce48`
+- **Old Commit Hash**: `dedb428`
+- **New Commit Hash**: `163ce48`
+- **Timestamp (IST)**: `2026-12-31 11:17:12 IST`
+- **Commit Message**: `[7/40] docs: explain how natural dyes are made`
+
+### Progression Summary
+Created `docs/07-how-natural-dyes-are-made.md` detailing the end-to-end natural dye production process.
+Covers source preparation, soaking and simmering extraction, fiber scouring and mordanting, pH/iron color shifting, and lake pigment precipitation.
+This is commit `[7/40]` in the numbered pre-app progression series following `dedb428` and changelog `51e1034`.
+
+### Keylogger Report
+`setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` is the newest log and records VS Code activity in `greatest`.
+It captures the user typing `prompt7explain how natural dyes are made.commit it` (with backspaces).
+This directly corresponds to creating and committing `docs/07-how-natural-dyes-are-made.md` with prefix `[7/40]`.
+The log file itself remains untracked in `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [dedb428] - 2026-12-31 11:15:36 IST
 
 - **Progression**: `725e07e` --> `14f78d2` --> `dedb428`
