@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [10f2459] - 2026-12-31 13:07:57 IST
+
+- **Progression**: `3654504` --> `2cb7a11` --> `10f2459`
+- **Old Commit Hash**: `3654504`
+- **New Commit Hash**: `10f2459`
+- **Timestamp (IST)**: `2026-12-31 13:07:57 IST`
+- **Commit Message**: `fix(test): use material_ui for widget keys`
+
+### Progression Summary
+Switched the widget test to the project's `material_ui` export for the `Key` type.
+This removes a deprecated Flutter material import warning without changing application behavior.
+Flutter analysis and all widget tests pass with the updated import.
+
+### Keylogger Report
+The newest available log, `setup/keylogger/Windows/logs/2026-12-31__12-01-09.log`, contains no entry for this test lint fix.
+It therefore does not independently confirm the correction.
+The fix followed analysis feedback during this session.
+
+---
+
 ## [3654504] - 2026-12-31 13:04:41 IST
 
 - **Progression**: `ad5b833` --> `0a40924` --> `3654504`
