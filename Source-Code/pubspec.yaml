@@ -1,5 +1,5 @@
 name: rainwater_calculator
-description: "A new Flutter project."
+description: "Colora: explore and create with color."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -48,6 +48,11 @@ dev_dependencies:
 flutter_launcher_icons:
   android: true
   image_path: "../assets/icon.png"
+  web:
+    generate: true
+    image_path: "../assets/icon.png"
+    background_color: "#F4F0FC"
+    theme_color: "#7556D9"
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec

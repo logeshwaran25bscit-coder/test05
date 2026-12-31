@@ -27,7 +27,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
     ];
 
     return MaterialApp(
-      title: 'RainWater Calculator',
+      title: 'Colora',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,
