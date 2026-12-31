@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [365540c] - 2026-12-31 12:38:12 IST
+
+- **Progression**: `7917156` --> `bdf5841` --> `365540c`
+- **Old Commit Hash**: `7917156`
+- **New Commit Hash**: `365540c`
+- **Timestamp (IST)**: `2026-12-31 12:38:12 IST`
+- **Commit Message**: `[36/40] feat: rebrand app as Colora with new icon`
+
+### Progression Summary
+Rebranded the app display name to Colora across the Flutter shell, Android label, and web metadata.
+Added a custom multicolor Colora icon and refreshed Android launcher and web/PWA icon assets.
+Updated the widget test to expect the new brand name.
+
+### Keylogger Report
+The newest available log, `setup/keylogger/Windows/logs/2026-12-31__12-01-09.log`, contains no prompt 36 entry.
+It therefore does not independently confirm this change; the branding update reflects the user's prompt in this session.
+The captured entries in that log cover earlier color encyclopedia and palette requests.
+
+---
+
 ## [7917156] - 2026-12-31 12:32:00 IST
 
 - **Progression**: `59b5da0` --> `f3ba4f4` --> `7917156`
