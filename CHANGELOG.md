@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [ca89075] - 2026-12-31 12:18:20 IST
+
+- **Progression**: `deb5485` --> `a5244a6` --> `ca89075`
+- **Old Commit Hash**: `deb5485`
+- **New Commit Hash**: `ca89075`
+- **Timestamp (IST)**: `2026-12-31 12:18:20 IST`
+- **Commit Message**: `[30/40] docs: link scanned colors to encyclopedia details`
+
+### Progression Summary
+Added documentation for opening an encyclopedia entry directly from a scanned color result.
+Defined entry content for color history, meaning, origin, artistic uses, related references, and sources.
+Included nearby shade selection, camera-estimate accuracy, cultural context, and accessible navigation.
+
+### Keylogger Report
+The newest log begins prompt 30 with the request to let people explore a scanned color immediately.
+The committed document specifies a direct scanner-to-encyclopedia flow with historical, cultural, and artistic details.
+The newest log is `setup/keylogger/Windows/logs/2026-12-31__12-01-09.log`.
+
+---
+
 ## [deb5485] - 2026-12-31 12:14:21 IST
 
 - **Progression**: `0573d73` --> `821de5a` --> `deb5485`
